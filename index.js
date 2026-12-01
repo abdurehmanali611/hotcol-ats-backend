@@ -14,7 +14,7 @@ function assertPrismaAtsModels() {
     !prisma.ats_access_otp?.findFirst
   ) {
     throw new Error(
-      "[HotCol ATS API] Prisma client is out of date — expected ATS models are missing. Run `npm run prisma:generate` in BackEnd.",
+      "[HostPilot ATS API] Prisma client is out of date — expected ATS models are missing. Run `npm run prisma:generate` in BackEnd.",
     );
   }
 }
@@ -49,7 +49,7 @@ server.applyMiddleware({
 app.get("/health", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol ATS GraphQL API",
+    service: "HostPilot ATS GraphQL API",
     timestamp: new Date().toISOString(),
   });
 });
@@ -57,7 +57,7 @@ app.get("/health", (_req, res) => {
 app.get("/", (_req, res) => {
   res.status(200).json({
     status: "OK",
-    service: "HotCol ATS GraphQL API",
+    service: "HostPilot ATS GraphQL API",
     graphql: "/graphql",
     health: "/health",
   });

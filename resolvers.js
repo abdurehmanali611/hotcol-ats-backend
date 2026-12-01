@@ -10,7 +10,7 @@ export const resolvers = {
   AtsVacancy: atsResolvers.AtsVacancy,
   AtsApplication: atsResolvers.AtsApplication,
   Query: {
-    _health: () => "HotCol ATS GraphQL API is running",
+    _health: () => "HostPilot ATS GraphQL API is running",
     ...atsResolvers.Query,
   },
   Mutation: {
